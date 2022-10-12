@@ -3,6 +3,7 @@
 * Formalize 😼 initial goals
 > * blinky bright color LED string with programmable interactive patterns
 > * switch with low activation force that can be placed on side of tray, wrappable in soft noodly and other tactiley interesting materials
+
 2022-10-12 Secret Basement Lab (SBL)
 * Rummage in bins
 * Find 2 meter strip of 60/meter neopixels [https://www.adafruit.com/product/1138?length=2](https://www.adafruit.com/product/1138?length=2)
