@@ -11,5 +11,7 @@
 * Find 2 meter strip of 60/meter neopixels [https://www.adafruit.com/product/1138?length=2](https://www.adafruit.com/product/1138?length=2)
 * Start prototype, following Adafruit Learning Guide [https://learn.adafruit.com/make-it-glow-your-first-neopixel-project/overview](https://learn.adafruit.com/make-it-glow-your-first-neopixel-project/overview)
 * Wanted more power, and to add motors (in the future); switched to [https://learn.adafruit.com/make-it-glow-with-crickit](https://learn.adafruit.com/make-it-glow-with-crickit)
+* first light!
+* tomorrow, explore learning guide for animations [https://learn.adafruit.com/neopixels-with-makecode/photon](https://learn.adafruit.com/neopixels-with-makecode/photon)
 
 
