@@ -12,3 +12,4 @@
 * Start prototype, following Adafruit Learning Guide [https://learn.adafruit.com/make-it-glow-your-first-neopixel-project/overview](https://learn.adafruit.com/make-it-glow-your-first-neopixel-project/overview)
 * Wanted more power, and to add motors (in the future); switched to [https://learn.adafruit.com/make-it-glow-with-crickit](https://learn.adafruit.com/make-it-glow-with-crickit)
 
+
