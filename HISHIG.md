@@ -1,0 +1,13 @@
+# How it Started; How it's Going
+
+2022-10-11 Maple Street Bistro
+* Coffee and brainstorming
+* Formalize 😼 initial goals
+> * blinky bright color LED string with programmable interactive patterns
+> * switch with low activation force that can be placed on side of tray, wrappable in soft noodly and other tactiley interesting materials
+
+2022-10-12 Secret Basement Lab (SBL)
+* Rummage in bins
+* Find 2 meter strip of 60/meter neopixels [https://www.adafruit.com/product/1138?length=2](https://www.adafruit.com/product/1138?length=2)
+* Start prototype, following Adafruit Learning Guide [https://learn.adafruit.com/make-it-glow-your-first-neopixel-project/overview](https://learn.adafruit.com/make-it-glow-your-first-neopixel-project/overview)
+
