@@ -12,9 +12,15 @@
 * Start prototype, following Adafruit Learning Guide [https://learn.adafruit.com/make-it-glow-your-first-neopixel-project/overview](https://learn.adafruit.com/make-it-glow-your-first-neopixel-project/overview)
 * Wanted more power, and to add motors (in the future); switched to [https://learn.adafruit.com/make-it-glow-with-crickit](https://learn.adafruit.com/make-it-glow-with-crickit)
 * first light!
-* tomorrow, explore learning guide for animations 
-* * [https://learn.adafruit.com/neopixels-with-makecode/photon](https://learn.adafruit.com/neopixels-with-makecode/photon)
-* * [https://learn.adafruit.com/neopixels-with-makecode/external-strips](https://learn.adafruit.com/neopixels-with-makecode/external-strips)
-* * [https://learn.adafruit.com/circuit-playground-neoanim-using-bitmaps-to-animate-neopixels/from-pixels-to-neopixels](https://learn.adafruit.com/circuit-playground-neoanim-using-bitmaps-to-animate-neopixels/from-pixels-to-neopixels)
+* tomorrow, explore learning guides for animations 
+
+2022-10-12 Secret Basement Lab (SBL)
+> * Reading, tinkering, printing switch parts
+> * [https://learn.adafruit.com/neopixels-with-makecode/photon](https://learn.adafruit.com/neopixels-with-makecode/photon)
+> * [https://learn.adafruit.com/neopixels-with-makecode/external-strips](https://learn.adafruit.com/neopixels-with-makecode/external-strips)
+> * [https://learn.adafruit.com/circuit-playground-neoanim-using-bitmaps-to-animate-neopixels/from-pixels-to-neopixels](https://learn.adafruit.com/circuit-playground-neoanim-using-bitmaps-to-animate-neopixels/from-pixels-to-neopixels)
+> * [https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices)
+
+
 
 
