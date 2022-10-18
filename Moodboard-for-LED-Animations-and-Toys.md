@@ -1,1 +1,6 @@
 # Moodboard for LED Animations and Toys
+* [https://www.youtube.com/watch?v=4ZCQMXImgzw](https://www.youtube.com/watch?v=4ZCQMXImgzw)
+* [https://www.youtube.com/watch?v=H8Cmht5duso](https://www.youtube.com/watch?v=H8Cmht5duso)
+* [https://learn.adafruit.com/led-snowboard-with-motion-reactive-animation](https://learn.adafruit.com/led-snowboard-with-motion-reactive-animation)
+* [https://fastled.io/](https://fastled.io/)
+* [https://www.tweaking4all.com/hardware/arduino/adruino-led-strip-effects/#LEDStripEffectMultiColorBouncingBalls](https://www.tweaking4all.com/hardware/arduino/adruino-led-strip-effects/#LEDStripEffectMultiColorBouncingBalls)
