@@ -14,6 +14,8 @@
 * first light!
 * tomorrow, explore learning guides for animations 
 
+
+
 2022-10-12 Secret Basement Lab (SBL)
 > * Reading, tinkering, printing switch parts
 > * [https://learn.adafruit.com/neopixels-with-makecode/photon](https://learn.adafruit.com/neopixels-with-makecode/photon)
