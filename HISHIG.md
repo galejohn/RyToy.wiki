@@ -17,11 +17,13 @@
 
 
 2022-10-12 Secret Basement Lab (SBL)
-> * Reading, tinkering, printing switch parts
-> * [https://learn.adafruit.com/neopixels-with-makecode/photon](https://learn.adafruit.com/neopixels-with-makecode/photon)
-> * [https://learn.adafruit.com/neopixels-with-makecode/external-strips](https://learn.adafruit.com/neopixels-with-makecode/external-strips)
-> * [https://learn.adafruit.com/circuit-playground-neoanim-using-bitmaps-to-animate-neopixels/from-pixels-to-neopixels](https://learn.adafruit.com/circuit-playground-neoanim-using-bitmaps-to-animate-neopixels/from-pixels-to-neopixels)
-> * [https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices)
+* Reading, tinkering, printing switch parts
+* [https://learn.adafruit.com/neopixels-with-makecode/photon](https://learn.adafruit.com/neopixels-with-makecode/photon)
+* [https://learn.adafruit.com/neopixels-with-makecode/external-strips](https://learn.adafruit.com/neopixels-with-makecode/external-strips)
+* [https://learn.adafruit.com/circuit-playground-neoanim-using-bitmaps-to-animate-neopixels/from-pixels-to-neopixels](https://learn.adafruit.com/circuit-playground-neoanim-using-bitmaps-to-animate-neopixels/from-pixels-to-neopixels)
+* [https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices)
+* [https://blog.adafruit.com/2022/10/20/halloween-sprint-pt-3-neopixel-wiring-harnesses-electronichalloween/](https://blog.adafruit.com/2022/10/20/halloween-sprint-pt-3-neopixel-wiring-harnesses-electronichalloween/)
+
 
 
 
