@@ -24,7 +24,11 @@
 * [https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices)
 * [https://blog.adafruit.com/2022/10/20/halloween-sprint-pt-3-neopixel-wiring-harnesses-electronichalloween/](https://blog.adafruit.com/2022/10/20/halloween-sprint-pt-3-neopixel-wiring-harnesses-electronichalloween/)
 
-
-
+* Light Touch Switch [https://makersmakingchange.com/project/light-touch-switch/](https://makersmakingchange.com/project/light-touch-switch/)
+* Box for switch jacks and Crickit
+* MakeCode programming for first version:
+* Switch 1 - run 1 cycle of current animation (continuous if held down)
+* Switch 2 - change hue to next hue 
+* Switch 3 - change animation to next animation
 
 
