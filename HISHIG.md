@@ -27,8 +27,8 @@
 * Light Touch Switch [https://makersmakingchange.com/project/light-touch-switch/](https://makersmakingchange.com/project/light-touch-switch/)
 * Box for switch jacks and Crickit
 * MakeCode programming for first version:
-* Switch 1 - run 1 cycle of current animation (continuous if held down)
-* Switch 2 - change hue to next hue 
-* Switch 3 - change animation to next animation
+  * Switch 1 - run 1 cycle of current animation (continuous if held down)
+  * Switch 2 - change hue to next hue 
+  * Switch 3 - change animation to next animation
 
 
