@@ -24,7 +24,7 @@
 * [https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices)
 * [https://blog.adafruit.com/2022/10/20/halloween-sprint-pt-3-neopixel-wiring-harnesses-electronichalloween/](https://blog.adafruit.com/2022/10/20/halloween-sprint-pt-3-neopixel-wiring-harnesses-electronichalloween/)
 
-Build stuff
+2022-11-03 Build stuff
 * Light Touch Switch [https://makersmakingchange.com/project/light-touch-switch/](https://makersmakingchange.com/project/light-touch-switch/)
 * Box for switch jacks and Crickit
 * MakeCode programming for first version:
