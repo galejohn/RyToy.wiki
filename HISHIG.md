@@ -30,6 +30,6 @@ Build stuff
 * MakeCode programming for first version:
   * Switch 1 - run 1 cycle of current animation (continuous if held down)
   * Switch 2 - change hue to next hue 
-  * Switch 3 - change animation to next animation
+
 
 
